@@ -1,3 +1,4 @@
+import { PathologyTeaser } from "@/components/sections/pathology-cloud";
 import { DlsmBusinessSection } from "@/components/home/dlsm-business-section";
 import type { Metadata } from "next";
 import { localizedPageMetadata } from "@/i18n/server";
@@ -155,6 +156,8 @@ export default function HomePage() {
           </div>
         </Container>
       </section>
+
+      <PathologyTeaser />
 
       <DlsmBusinessSection />
 
