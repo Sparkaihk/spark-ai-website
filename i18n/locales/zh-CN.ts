@@ -216,5 +216,12 @@ export const zhCN = {
   "concept.optical.body": "在同一舱内组织光驱、盘匣与双夹爪运动机构。",
   "concept.service.title": "面向维护的分区",
   "concept.service.body": "规划侧面维护入口，以及独立控制与电源区域。",
-  "concept.caption": "外观概念示意，非工程定型。结构、尺寸、配置及交付范围以经确认的产品资料为准。"
+  "concept.caption": "外观概念示意，非工程定型。结构、尺寸、配置及交付范围以经确认的产品资料为准。",
+  "navigation.pathology": "病理云",
+  "footer.pathology": "数智病理云",
+  "footer.pathologySecurity": "病理云安全与合规",
+  "meta.pathology.title": "数智病理云影像存储与治理｜Spark AI",
+  "meta.pathology.description": "面向医疗机构的院内 WSI 影像长期归档、生命周期治理、开放接口与 90 天轻量验证方案。",
+  "meta.pathologySecurity.title": "病理云安全与合规｜Spark AI",
+  "meta.pathologySecurity.description": "院方数据主权、身份映射与密钥管理、独立验收、合规留存及无损退出原则。",
 } satisfies Record<TranslationKey, string>;
