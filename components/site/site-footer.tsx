@@ -72,7 +72,7 @@ export function SiteFooter() {
           <div>
             <T id="footer.contact" as="h2" className="text-sm font-semibold text-foreground" />
             <div className="mt-4 space-y-3 text-sm leading-6 text-muted-foreground">
-              <Link href="mailto:info@sparkai.hk" className="flex items-center gap-2 text-primary transition-colors hover:text-accent"><Mail className="size-4" aria-hidden="true" />info@sparkai.hk</Link>
+              <Link href="mailto:info.sparkaitech@gmail.com" className="flex items-center gap-2 text-primary transition-colors hover:text-accent"><Mail className="size-4 shrink-0" aria-hidden="true" /><span className="min-w-0 break-all">info.sparkaitech@gmail.com</span></Link>
               <T id="footer.companyName" as="p" />
               <T id="footer.location" as="p" />
             </div>
