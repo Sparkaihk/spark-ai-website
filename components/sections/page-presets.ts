@@ -273,7 +273,7 @@ export const pagePresets: Record<string, InvestorPageProps> = {
       en: "Government agencies, enterprises, investors, and partners are welcome to contact Spark AI Technology Limited about Spark AI Appliance™, enterprise retrieval, long-term archival, and knowledge infrastructure collaboration.",
     },
     primaryCta: { zh: "联系团队", en: "Contact the team" },
-    primaryHref: "mailto:info@sparkai.hk",
+    primaryHref: "mailto:info.sparkaitech@gmail.com",
     secondaryCta: { zh: "返回首页", en: "Back Home" },
     secondaryHref: "/",
     diagram: ["Inquiry", "Discovery", "Architecture", "Pilot", "Deployment", "Scale"],
