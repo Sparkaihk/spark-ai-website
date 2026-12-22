@@ -63,7 +63,7 @@ export const solutionsPage = page(
 
 export const resourcesPage = page(
   { zh: "产品资料", en: "Resources" },
-  { zh: "经批准的 Spark AI 白皮书、产品文档与架构资料可通过咨询或合作伙伴审核流程获取。", en: "Approved Spark AI materials are available through consultation and partner review." },
+  { zh: "数智病理云实施方案、DLSM 医疗影像白皮书和试点验收表可在本页免费下载。", en: "Download the Digital Pathology Cloud pilot plan, DLSM medical imaging whitepaper and pilot acceptance worksheet." },
   ["Principles", "White Papers", "Architecture", "Product", "Research", "Contact"],
   Database,
 );
