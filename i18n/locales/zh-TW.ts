@@ -216,5 +216,12 @@ export const zhTW = {
   "concept.optical.body": "在同一艙內組織光驅、盤匣與雙夾爪運動機構。",
   "concept.service.title": "面向維護的分區",
   "concept.service.body": "規劃側面維護入口，以及獨立控制與電源區域。",
-  "concept.caption": "外觀概念示意，非工程定型。結構、尺寸、配置及交付範圍以經確認的產品資料為準。"
+  "concept.caption": "外觀概念示意，非工程定型。結構、尺寸、配置及交付範圍以經確認的產品資料為準。",
+  "navigation.pathology": "病理雲",
+  "footer.pathology": "數智病理雲",
+  "footer.pathologySecurity": "病理雲安全與合規",
+  "meta.pathology.title": "數智病理雲影像儲存與治理｜Spark AI",
+  "meta.pathology.description": "面向醫療機構的院內 WSI 影像長期歸檔、生命週期治理、開放接口與 90 天輕量驗證方案。",
+  "meta.pathologySecurity.title": "病理雲安全與合規｜Spark AI",
+  "meta.pathologySecurity.description": "院方數據主權、身份映射與密鑰管理、獨立驗收、合規留存及無損退出原則。",
 } satisfies Record<TranslationKey, string>;
