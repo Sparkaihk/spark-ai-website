@@ -261,7 +261,7 @@ export default function EnterpriseRagPlatformPage() {
                   </Link>
                 </Button>
                 <Button asChild variant="outline" size="lg" className="rounded-[20px] border-sky-100 bg-white/72 shadow-sm backdrop-blur-xl transition duration-300 hover:-translate-y-0.5 hover:bg-white hover:shadow-[0_18px_50px_rgba(37,99,235,0.14)]">
-                  <a href="mailto:info@sparkai.hk?subject=Enterprise%20RAG%20Platform%20White%20Paper">
+                  <a href="mailto:info.sparkaitech@gmail.com?subject=Enterprise%20RAG%20Platform%20White%20Paper">
                     <LocalizedText en="Download White Paper" zh="下载白皮书" />
                     <FileDown aria-hidden="true" />
                   </a>
@@ -401,7 +401,7 @@ export default function EnterpriseRagPlatformPage() {
                 <Link href="/contact"><LocalizedText en="Book Demo" zh="预约演示" /></Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="rounded-[20px] border-white/60 bg-transparent text-white hover:bg-white hover:text-primary">
-                <a href="mailto:info@sparkai.hk?subject=Enterprise%20RAG%20Platform%20White%20Paper"><LocalizedText en="Download White Paper" zh="下载白皮书" /></a>
+                <a href="mailto:info.sparkaitech@gmail.com?subject=Enterprise%20RAG%20Platform%20White%20Paper"><LocalizedText en="Download White Paper" zh="下载白皮书" /></a>
               </Button>
             </div>
           </AnimatedBlock>
