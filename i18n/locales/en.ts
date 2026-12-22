@@ -214,7 +214,14 @@ export const en = {
   "concept.optical.body": "Organize drives, disc magazines and the dual-gripper mechanism within one chamber.",
   "concept.service.title": "Service-oriented layout",
   "concept.service.body": "Plan side maintenance access and separate control and power areas.",
-  "concept.caption": "Exterior concept illustration, not a finalized engineering design. Structure, dimensions, configuration and delivery scope are subject to confirmed product documentation."
+  "concept.caption": "Exterior concept illustration, not a finalized engineering design. Structure, dimensions, configuration and delivery scope are subject to confirmed product documentation.",
+  "navigation.pathology": "Pathology Cloud",
+  "footer.pathology": "Digital pathology cloud",
+  "footer.pathologySecurity": "Pathology cloud security & compliance",
+  "meta.pathology.title": "Digital Pathology Cloud | Spark AI",
+  "meta.pathology.description": "On-premises WSI lifecycle governance, trusted archival, open interfaces and a proposed 90-day pilot for healthcare institutions.",
+  "meta.pathologySecurity.title": "Pathology Cloud Security & Compliance | Spark AI",
+  "meta.pathologySecurity.description": "Hospital-controlled data, identity mappings, independent acceptance, and compliant retention and exit principles.",
 } as const;
 
 export type TranslationKey = keyof typeof en;
