@@ -170,7 +170,7 @@ export default function ColdDataPlatformPage() {
                   </Link>
                 </Button>
                 <Button asChild variant="outline" size="lg" className="rounded-[20px] border-sky-100 bg-white/72 shadow-sm backdrop-blur-xl transition duration-300 hover:-translate-y-0.5 hover:bg-white hover:shadow-[0_18px_50px_rgba(37,99,235,0.14)]">
-                  <a href="mailto:info@sparkai.hk?subject=100PB%20AI%20Cold%20Data%20Platform%20White%20Paper">
+                  <a href="mailto:info.sparkaitech@gmail.com?subject=100PB%20AI%20Cold%20Data%20Platform%20White%20Paper">
                     <LocalizedText zh="下载白皮书" en="Download White Paper" />
                     <FileDown aria-hidden="true" />
                   </a>
@@ -273,7 +273,7 @@ export default function ColdDataPlatformPage() {
                 <Link href="/contact"><T id="common.bookDemo" /></Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="rounded-[20px] border-white/60 bg-transparent text-white hover:bg-white hover:text-primary">
-                <a href="mailto:info@sparkai.hk?subject=100PB%20AI%20Cold%20Data%20Platform%20White%20Paper"><LocalizedText zh="下载白皮书" en="Download White Paper" /></a>
+                <a href="mailto:info.sparkaitech@gmail.com?subject=100PB%20AI%20Cold%20Data%20Platform%20White%20Paper"><LocalizedText zh="下载白皮书" en="Download White Paper" /></a>
               </Button>
             </div>
           </AnimatedBlock>
