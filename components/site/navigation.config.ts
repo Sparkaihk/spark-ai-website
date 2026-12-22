@@ -1,5 +1,5 @@
 import type { LucideIcon } from "lucide-react";
-import { BookOpen, Boxes, Building2, Cpu, Landmark, Layers3, Network, Database } from "lucide-react";
+import { BookOpen, Boxes, Building2, Cpu, Landmark, Layers3, Network, Database, Microscope } from "lucide-react";
 
 import type { TranslationKey } from "@/i18n/dictionary";
 
@@ -16,6 +16,7 @@ export const siteRoutes: SiteRoute[] = [
   { labelKey: "navigation.technology", href: "/technology", icon: Network },
   { labelKey: "navigation.knowledge", href: "/knowledge", icon: BookOpen },
   { labelKey: "navigation.solutions", href: "/solutions", icon: Boxes },
+  { labelKey: "navigation.pathology", href: "/solutions/pathology-cloud", icon: Microscope },
   { labelKey: "navigation.principles", href: "/principles", icon: Landmark },
   { labelKey: "navigation.company", href: "/about", icon: Building2 },
 ];

@@ -60,6 +60,8 @@ const metadataRoutes: Array<{ test: (path: string) => boolean; title: Translatio
   { test: (path) => path === "/products/spark-ai-appliance", title: "meta.appliance.title", description: "meta.appliance.description" },
   { test: (path) => path === "/technology", title: "meta.technology.title", description: "meta.technology.description" },
   { test: (path) => path.startsWith("/knowledge"), title: "meta.knowledge.title", description: "meta.knowledge.description" },
+  { test: (path) => path === "/solutions/pathology-cloud/security", title: "meta.pathologySecurity.title", description: "meta.pathologySecurity.description" },
+  { test: (path) => path.startsWith("/solutions/pathology-cloud"), title: "meta.pathology.title", description: "meta.pathology.description" },
   { test: (path) => path.startsWith("/solutions"), title: "meta.solutions.title", description: "meta.solutions.description" },
   { test: (path) => path === "/principles", title: "meta.principles.title", description: "meta.principles.description" },
   { test: (path) => path === "/about", title: "meta.company.title", description: "meta.company.description" },

@@ -12,6 +12,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/technology",
     "/knowledge",
     "/solutions",
+    "/solutions/pathology-cloud",
+    "/solutions/pathology-cloud/security",
     "/principles",
     "/about",
     "/contact",
