@@ -27,6 +27,8 @@ const footerGroups: Array<{ title: TranslationKey; links: Array<{ label: Transla
       { label: "footer.knowledgeCenter", href: "/knowledge" },
       { label: "footer.principles", href: "/principles" },
       { label: "footer.solutions", href: "/solutions" },
+      { label: "footer.pathology", href: "/solutions/pathology-cloud" },
+      { label: "footer.pathologySecurity", href: "/solutions/pathology-cloud/security" },
     ],
   },
   {
